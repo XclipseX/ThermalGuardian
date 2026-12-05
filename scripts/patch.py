@@ -49,3 +49,14 @@ for f in root.glob("smali*/**/*.smali"):
     if f"{OLD_PKG}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" in s:
         f.write_text(s.replace(f"{OLD_PKG}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION", f"{NEW_PKG}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"))
         print("renamed permission in", f)
+
+# ---- Make the app show up in the launcher (original only has category INFO) ----
+t = m.read_text()
+t = t.replace('<category android:name="android.intent.category.INFO"/>',
+              '<category android:name="android.intent.category.INFO"/>\n                <category android:name="android.intent.category.LAUNCHER"/>', 1)
+m.write_text(t)
+
+# ---- Increase versionCode every build so new builds update the previous one ----
+import os
+build = int(os.environ.get("BUILD_NUM", "0"))
+y.write_text(re.sub(r"versionCode: (\d+)", lambda x: f"versionCode: {int(x.group(1)) + build}", y.read_text()))

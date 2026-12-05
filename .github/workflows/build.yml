@@ -30,6 +30,7 @@ jobs:
       - name: Build
         env:
           APKTOOL: apktool.jar
+          BUILD_NUM: ${{ github.run_number }}
           LIMIT: ${{ github.event.inputs.limit || '20' }}
         run: ./scripts/build.sh
       - name: Publish raw APK to Releases
