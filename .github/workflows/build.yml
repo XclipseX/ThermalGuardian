@@ -1,0 +1,35 @@
+name: Build patched Thermal Guardian
+
+on:
+  push:
+    branches: [ccr-da85499a-xxkqah, main]
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Slider range +/- N around 38C (threshold = 38-N .. 38+N)"
+        default: "20"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - name: Download apktool
+        run: curl -sSL -o apktool.jar https://github.com/iBotPeaches/Apktool/releases/download/v2.10.0/apktool_2.10.0.jar
+      - name: Add Android build-tools to PATH
+        run: |
+          BT=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+          echo "$BT" >> "$GITHUB_PATH"
+      - name: Build
+        env:
+          APKTOOL: apktool.jar
+          LIMIT: ${{ github.event.inputs.limit || '20' }}
+        run: ./scripts/build.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Thermal_Guardian_patched
+          path: build/Thermal_Guardian_patched.apk
