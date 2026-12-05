@@ -9,6 +9,9 @@ on:
         description: "Slider range +/- N around 38C (threshold = 38-N .. 38+N)"
         default: "20"
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -29,7 +32,11 @@ jobs:
           APKTOOL: apktool.jar
           LIMIT: ${{ github.event.inputs.limit || '20' }}
         run: ./scripts/build.sh
-      - uses: actions/upload-artifact@v4
-        with:
-          name: Thermal_Guardian_patched
-          path: build/Thermal_Guardian_patched.apk
+      - name: Publish raw APK to Releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="patched-${{ github.run_number }}"
+          gh release create "$TAG" build/Thermal_Guardian_patched.apk \
+            --title "Thermal Guardian patched #${{ github.run_number }}" \
+            --notes "Slider range +/-${LIMIT:-20}" --target "$GITHUB_SHA"
