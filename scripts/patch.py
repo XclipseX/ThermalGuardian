@@ -24,3 +24,28 @@ for f in root.glob('smali*/**/*.smali'):
         f.write_text(s2); n += c; print('patched', f)
 if n == 0:
     sys.exit('patch anchor not found')
+
+# ---- Rename package / label so it installs side by side with the original app ----
+NEW_PKG = "com.xclipsex.thermalguardian"
+OLD_PKG = "com.samsung.android.thermalguardian"
+NEW_LABEL = "Thermal Guardian Mod"
+
+# 1) manifest package (apktool rewrites it on build)
+y = root / "apktool.yml"
+y.write_text(re.sub(r"renameManifestPackage:.*", f"renameManifestPackage: {NEW_PKG}", y.read_text()))
+
+# 2) manifest: provider authority + custom permission must be unique per package, and new label
+m = root / "AndroidManifest.xml"
+t = m.read_text()
+t = t.replace(f'package="{OLD_PKG}"', f'package="{NEW_PKG}"', 1)
+t = t.replace(f"{OLD_PKG}.androidx-startup", f"{NEW_PKG}.androidx-startup")
+t = t.replace(f"{OLD_PKG}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION", f"{NEW_PKG}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION")
+t = t.replace('android:label="@string/app_name"', f'android:label="{NEW_LABEL}"', 1)
+m.write_text(t)
+
+# 3) same permission string used in code (registerReceiver)
+for f in root.glob("smali*/**/*.smali"):
+    s = f.read_text()
+    if f"{OLD_PKG}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" in s:
+        f.write_text(s.replace(f"{OLD_PKG}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION", f"{NEW_PKG}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"))
+        print("renamed permission in", f)
