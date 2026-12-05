@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:tag="layout/activity_notice_permissions_0" android:background="@color/common_widget_round_and_bg_color" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:focusable="false" android:clickable="false" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_constraintBottom_toTopOf="parent" app:layout_constraintTop_toBottomOf="parent">
+        <TextView android:textSize="@dimen/chn_permissions_title_size" android:textColor="@color/common_main_text_color" android:id="@id/title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/chn_permissions_padding" android:paddingEnd="@dimen/chn_permissions_padding" android:layout_marginHorizontal="@dimen/chn_permissions_title_margin_horizontal" android:layout_marginVertical="@dimen/chn_permissions_title_margin_vertical" />
+        <RelativeLayout android:id="@id/content" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+            <fragment android:id="@id/permissions" android:layout_width="fill_parent" android:layout_height="wrap_content" class="com.samsung.android.utilityapp.common.permission.PermissionFragment" />
+        </RelativeLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/buttons" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/chn_permissions_btn_margin_horizontal">
+            <Button android:textAppearance="@style/GGWinset.Font.Medium" android:textSize="@dimen/permissions_text_size" android:textColor="@color/common_main_text_color" android:id="@id/cancel_button" android:background="@drawable/button_ripple" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/common_cancel" android:layout_weight="1.0" />
+            <TextView android:layout_width="@dimen/chn_permissions_btn_margin_horizontal" android:layout_height="wrap_content" />
+            <Button android:textAppearance="@style/GGWinset.Font.Medium" android:textSize="@dimen/permissions_text_size" android:textColor="@color/common_main_text_color" android:id="@id/continue_button" android:background="@drawable/button_ripple" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/common_continue" android:layout_weight="1.0" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

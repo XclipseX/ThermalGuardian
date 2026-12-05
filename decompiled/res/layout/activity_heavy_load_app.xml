@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:tag="layout/activity_heavy_load_app_0" android:background="@color/sec_round_and_bg_color" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:tag="binding_1" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <include android:id="@id/extended_app_bar" layout="@layout/extended_app_bar_layout" />
+        <com.samsung.android.utilityapp.common.ui.FlexibleSpaceLayout android:orientation="vertical" android:id="@id/flexible_space_layout" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+            <RelativeLayout android:background="@color/common_round_and_bg_color" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/progress_bar" android:background="@color/common_round_and_bg_color" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                        <ProgressBar android:layout_width="wrap_content" android:layout_height="wrap_content" android:indeterminate="true" />
+                    </LinearLayout>
+                    <androidx.recyclerview.widget.RecyclerView android:orientation="vertical" android:id="@id/list_apps_recycler_view" android:background="@color/card_view_background" android:scrollbars="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="false" />
+                    <androidx.core.widget.NestedScrollView android:id="@id/no_app_tv_nested" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true">
+                        <TextView android:textSize="@dimen/dialog_button_action_text_size" android:textColor="@color/main_text_color" android:gravity="center" android:layout_gravity="center" android:id="@id/noApps" android:background="@color/common_round_and_bg_color" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                    </androidx.core.widget.NestedScrollView>
+                </LinearLayout>
+            </RelativeLayout>
+        </com.samsung.android.utilityapp.common.ui.FlexibleSpaceLayout>
+        <include android:id="@id/floating_app_bar" layout="@layout/floating_app_bar_layout" />
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+    <include android:id="@id/bottom_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" layout="@layout/layout_floating_bottom_button" />
+</RelativeLayout>

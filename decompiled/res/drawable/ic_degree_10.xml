@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="48.0dip" android:width="48.0dip" android:autoMirrored="true" android:viewportWidth="180.0" android:viewportHeight="180.0" xmlns:aapt="http://schemas.android.com/aapt"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="@drawable/$ic_degree_10__0" android:pathData="M90.7,12.7c-43.3,0 -78.5,35.2 -78.5,78.5s35.2,78.5 78.5,78.5c43.3,0 78.5,-35.2 78.5,-78.5S134,12.7 90.7,12.7z" />
+    <path android:fillColor="#ff281313" android:pathData="M143.3,61.3c-16.5,-0.4 -31.3,8.7 -38.6,23.5c-1.8,3.6 2.8,6.3 5.8,5.1c7.7,-3 15.7,-4.4 24,-4.2c5.4,0.1 6.8,-4 1.3,-5.4c-9.5,-2.4 -19.9,-1.6 -29,2.1c1.9,1.7 3.9,3.4 5.8,5.1c5.6,-11.3 18,-22 30.5,-21.6C148.5,66 148.7,61.4 143.3,61.3L143.3,61.3z" android:strokeColor="#ff281313" android:strokeWidth="1.0" />
+    <path android:fillColor="#ff281313" android:pathData="M42.6,59c16.5,-0.4 31.3,8.7 38.6,23.5c1.8,3.6 -2.8,6.3 -5.8,5.1c-7.7,-3 -15.7,-4.4 -24,-4.2c-5.4,0.1 -6.8,-4 -1.3,-5.4c9.5,-2.4 19.9,-1.6 29,2.1c-1.9,1.7 -3.9,3.4 -5.8,5.1c-5.6,-11.3 -18,-22 -30.5,-21.6C37.5,63.8 37.2,59.2 42.6,59L42.6,59z" android:strokeColor="#ff281313" android:strokeWidth="1.0" />
+    <path android:fillColor="#ff281313" android:pathData="M94.882,146.575a11.8,6.3 92.763,1 0,1.137 -23.572a11.8,6.3 92.763,1 0,-1.137 23.572z" />
+    <group>
+        <clip-path android:pathData="M90.7,12.7c-43.3,0 -78.5,35.2 -78.5,78.5s35.2,78.5 78.5,78.5c43.3,0 78.5,-35.2 78.5,-78.5S134,12.7 90.7,12.7z" />
+        <path android:fillColor="#ff000000" android:pathData="M99.3,101.9c6.6,4.1 11.9,10.9 16,17.4c4.1,6.4 7.3,15.9 12.5,21.7s11.8,9.9 19.5,10.5c7.8,0.6 15.2,-6.5 16.3,-13.7c1.1,-7.3 -4,-14.6 -10.1,-19.5c-15.8,-12.6 -37.1,-19.2 -57.3,-19" android:strokeAlpha="0.3" android:fillAlpha="0.3" />
+    </group>
+    <path android:fillColor="#ff6beff2" android:pathData="M99.7,100.8c7.2,3 13.6,8.8 18.7,14.5c5.1,5.7 9.8,14.5 15.8,19.3c6,4.8 13.2,7.9 21,7.2c7.8,-0.7 14,-8.9 13.9,-16.2c-0.1,-7.4 -6.3,-13.8 -13.2,-17.6c-17.7,-9.8 -39.8,-12.9 -59.6,-9.4" />
+</vector>

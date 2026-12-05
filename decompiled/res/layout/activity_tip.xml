@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:tag="layout/activity_tip_0" android:background="@color/sec_round_and_bg_color" android:layout_width="fill_parent" android:layout_height="fill_parent" xmlns:app="http://schemas.android.com/apk/res-auto"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:tag="binding_1" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <include android:id="@id/extended_app_bar" layout="@layout/extended_app_bar_layout" />
+        <com.samsung.android.utilityapp.common.ui.GGNestedScrollView android:id="@id/nested_scroll_view" android:background="@color/sec_round_and_bg_color" android:scrollbars="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:orientation="vertical" android:background="@drawable/button_shape" android:padding="@dimen/padding_top" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_bottom">
+                        <TextView android:textSize="@dimen/text_header" android:textStyle="bold" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/padding_top" android:text="@string/thermal_control_cpu_speed" />
+                        <TextView android:textSize="@dimen/main_text" android:id="@id/tip_additional_setting_cpu" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/tip_additional_setting_cpu" />
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:background="@drawable/button_shape" android:padding="@dimen/padding_top" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_bottom">
+                        <TextView android:textSize="@dimen/text_header" android:textStyle="bold" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/padding_top" android:text="@string/thermal_control_brightness" />
+                        <TextView android:textSize="@dimen/main_text" android:id="@id/tip_additional_setting_brightness" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/tip_additional_setting_brightness" />
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:id="@id/tip_layout_network" android:background="@drawable/button_shape" android:padding="@dimen/padding_top" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_bottom">
+                        <TextView android:textSize="@dimen/text_header" android:textStyle="bold" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/padding_top" android:text="@string/thermal_control_network" />
+                        <TextView android:textSize="@dimen/main_text" android:id="@id/tip_additional_setting_network" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/tip_additional_setting_network" />
+                    </LinearLayout>
+                    <View android:id="@id/bottom_vacant_space" style="@style/VacantSpaceForCorners" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.samsung.android.utilityapp.common.ui.GGNestedScrollView>
+        <include android:id="@id/floating_app_bar" layout="@layout/floating_app_bar_layout" />
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</RelativeLayout>

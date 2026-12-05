@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:background="@color/sec_round_and_bg_color" android:focusable="false" android:clickable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/no_button_footer_height"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

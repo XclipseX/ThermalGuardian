@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_title">Giới thiệu</string>
+    <string name="additional_settings_title">Thêm cài đặt</string>
+    <string name="advanced_settings_description">Chọn cài đặt để hạn chế tăng cường. Nó sẽ giúp điều chỉnh nhiệt độ thiết bị.</string>
+    <string name="ambient_content">Tiếp xúc lâu với môi trường nhiệt độ cao có thể gây quá nhiệt.</string>
+    <string name="ambient_title">Nhiệt độ môi trường</string>
+    <string name="app_info">Thông tin ứng dụng</string>
+    <string name="apply">Áp dụng</string>
+    <string name="battery_charging">Sạc pin</string>
+    <string name="blankets_content">Thiết bị có thể bị quá nhiệt khi quá trình làm mát bị gián đoạn. Vui lòng kiểm tra các vật liệu xung quanh thiết bị.</string>
+    <string name="blankets_title">Vật liệu xung quanh</string>
+    <string name="can_not_set_control_level">Không thể thay đổi.</string>
+    <string name="cancel">Hủy</string>
+    <string name="change_control_level_message_decreased">Ngưỡng nhiệt sẽ giảm %d°C so với mặc định.</string>
+    <string name="change_control_level_message_default">Ngưỡng nhiệt sẽ được đưa về mặc định.</string>
+    <string name="change_control_level_message_increased">Ngưỡng nhiệt sẽ tăng %d°C so với mặc định.</string>
+    <string name="charger_ac_title">Sạc AC</string>
+    <string name="charger_fast_title">Sạc nhanh</string>
+    <string name="charger_usb_title">Sạc USB</string>
+    <string name="charger_wireless_title">Sạc không dây</string>
+    <string name="charging_content">Hãy đảm bảo sạc thiết bị của bạn tốt nhất trên bề mặt cứng và mát để nhiệt tạo ra khi sạc pin sẽ không bị giữ lại.</string>
+    <string name="chn_permissions_title">%s sử dụng các quyền này</string>
+    <string name="close">Đóng</string>
+    <string name="common_cancel">Thoát</string>
+    <string name="common_continue">Tiếp tục</string>
+    <string name="cpu_content">"Nếu bạn nhìn thấy các điểm trên biểu đồ, chọn vào các điểm để xem danh sách 5 tiến trình chiếm dụng nhiều CPU nhất tại từng thời điểm.
+Để kiểm tra nguyên nhân chính xác gây quá nhiệt, vui lòng xem cửa sổ Ngưỡng nhiệt."</string>
+    <string name="cpu_usage">CPU sử dụng</string>
+    <string name="delete">Xóa</string>
+    <string name="desc_not_selected">Chưa chọn.</string>
+    <string name="desc_selected">Đã chọn.</string>
+    <string name="done">Hoàn tất</string>
+    <string name="dont_show_again">Không hiển thị lại</string>
+    <string name="environment">Môi trường</string>
+    <string name="heavy_app_description">Nếu nhiệt độ thiết bị của bạn cao, tốc độ CPU có thể bị hạn chế khi sử dụng những ứng dụng này.</string>
+    <string name="hide_temperature">Ẩn nhiệt độ</string>
+    <string name="high_battery_consumption">Mức sử dụng pin cao</string>
+    <string name="high_cpu_usage">Mức sử dụng CPU cao</string>
+    <string name="high_network_usage">Mức sử dụng mạng di động cao</string>
+    <string name="high_processing_speed">Cao</string>
+    <string name="last_24_hours">%d giờ qua</string>
+    <string name="maximum">Tối đa</string>
+    <string name="no_data">Không có dữ liệu</string>
+    <string name="only_for_android_10_or_less">Quyền này chỉ cần thiết với phiên bản Android 10 và trước đó.</string>
+    <string name="open_source_licenses">Giấy phép mã nguồn mở</string>
+    <string name="permission_storage">Bộ nhớ</string>
+    <string name="permission_storage_description">Để chỉ chọn ứng dụng được sử dụng trong 30 ngày qua, bạn cần cho phép sử dụng theo dõi trong Cài đặt.</string>
+    <string name="permission_usage_data_access">Truy cập dữ liệu sử dụng</string>
+    <string name="permission_usage_data_access_description">Dùng để chọn ứng dụng được sử dụng trong 30 ngày gần đây.</string>
+    <string name="permissions">Quyền</string>
+    <string name="permissions_required_description">Cần phải có quyền sau đây.</string>
+    <string name="phone_not_supported">Không hỗ trợ trên điện thoại này</string>
+    <string name="processing_speed_content">Tối ưu hóa tốc độ xử lý hiệu quả cho việc điều chỉnh nhiệt độ.</string>
+    <string name="processing_speed_title">Tốc độ xử lý</string>
+    <string name="radio_off">Tắt</string>
+    <string name="radio_on">Bật</string>
+    <string name="reason_list" formatted="false">&lt;b>Nguyên nhân&lt;/b> (%s - %s)</string>
+    <string name="restricted_app_title">Ứng dụng bị hạn chế</string>
+    <string name="select_apps">Ứng dụng đã chọn</string>
+    <string name="selected">Đã chọn</string>
+    <string name="settings_button">Cài đặt</string>
+    <string name="show_temperature">Hiển thị nhiệt độ</string>
+    <string name="special_sensitive_required_permissions">Quyền cần thiết nhạy cảm đặc biệt</string>
+    <string name="sunlight_content">Để thiết bị của bạn dưới ánh nắng trực tiếp có thể khiến thiết bị quá nóng. Nên di chuyển nó đến một nơi nào đó mát mẻ hơn.</string>
+    <string name="sunlight_title">Ánh nắng mặt trời</string>
+    <string name="tablet_not_supported">Không hỗ trợ trên máy tính bảng này</string>
+    <string name="temperature">Nhiệt độ</string>
+    <string name="text_all">Tất cả</string>
+    <string name="thermal_control_brightness">Giảm tối đa độ sáng khi quá nhiệt.</string>
+    <string name="thermal_control_cpu_speed">Giới hạn tốc độ CPU khi quá nhiệt.</string>
+    <string name="thermal_control_hrr">Áp dụng độ mượt chuyển động tiêu chuẩn khi quá nhiệt.</string>
+    <string name="thermal_control_network">Tắt 5G nếu việc sử dụng dữ liệu thấp khi bật màn hình.</string>
+    <string name="thorttling_threshold_control_help_tip">Điều chỉnh tăng giảm ngưỡng nhiệt. Ngưỡng nhiệt thấp giúp thiết bị mát hơn và hạn chế quá nóng. Ngưỡng nhiệt cao cho phép thiết bị giữ hiệu năng tốt hơn ngay cả khi ở nhiệt độ cao hơn, nhưng có thể dễ bị nóng hơn.</string>
+    <string name="throttling">Ngưỡng nhiệt</string>
+    <string name="throttling_controller">Ngưỡng nhiệt</string>
+    <string name="tip_additional_setting_brightness">"Nếu độ sáng hiển thị cao, nhiệt độ máy có thể tăng nhanh.
+Bạn có thể giới hạn độ sáng tối đa tích cực hơn thông qua cài đặt bổ sung, và nhanh chóng làm mát nhiệt độ máy."</string>
+    <string name="tip_additional_setting_cpu">"Tăng tốc CPU là tính năng sử dụng nhiều tài nguyên tức thời.
+Nếu bạn sử dụng tăng tốc CPU khi thiết bị đang nóng, nhiệt độ máy có thể tăng nhanh.
+Bạn có thể giảm mức độ tăng tốc CPU bằng cách cài đặt bổ sung và nhanh chóng làm mát nhiệt độ máy."</string>
+    <string name="tip_additional_setting_network">"Nếu dữ liệu di động đang thấp, bạn có thể dùng dữ liệu bình thường mà không cần 5G.
+Bạn có thể ngăn chặn máy nóng bằng cách giới hạn sử dụng 5G khi dữ liệu di động thấp."</string>
+    <string name="tip_title">Gợi ý</string>
+    <string name="version_text">Phiên bản %s</string>
+    <string name="zoom_help_tip">Chụm ngón tay để phóng to hoặc thu nhỏ.</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:tag="layout/layout_chart_legend_0" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="end|center" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent" android:paddingEnd="16.0dip">
+        <ImageView android:background="@drawable/ic_legend_data_set" android:padding="@dimen/legend_icon_padding" android:layout_width="@dimen/legend_icon_size" android:layout_height="@dimen/legend_icon_size" android:src="@drawable/ic_charging" android:tint="@color/color_charging_dark" android:layout_marginEnd="@dimen/legend_icon_horizontal_margin" android:backgroundTint="@color/color_charging_background" />
+        <TextView android:textSize="@dimen/legend_label_size" android:textColor="@color/color_main_text" android:id="@id/battery_usage_legend" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/battery_charging" />
+    </LinearLayout>
+    <LinearLayout android:gravity="end|center" android:id="@id/legend_temperature" android:layout_width="wrap_content" android:layout_height="fill_parent" android:paddingEnd="16.0dip">
+        <ImageView android:background="@drawable/ic_legend_data_set" android:padding="@dimen/legend_icon_padding" android:layout_width="@dimen/legend_icon_size" android:layout_height="@dimen/legend_icon_size" android:src="@drawable/ic_thermometer" android:tint="@color/color_temperature_primary" android:layout_marginEnd="@dimen/legend_icon_horizontal_margin" android:backgroundTint="@color/color_temperature_background" />
+        <TextView android:textSize="@dimen/legend_label_size" android:textColor="@color/color_legend_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/temperature" />
+    </LinearLayout>
+    <LinearLayout android:gravity="end|center" android:id="@id/legend_throttling" android:layout_width="wrap_content" android:layout_height="fill_parent" android:paddingEnd="16.0dip">
+        <ImageView android:background="@drawable/ic_legend_data_set" android:padding="@dimen/legend_icon_padding" android:layout_width="@dimen/legend_icon_size" android:layout_height="@dimen/legend_icon_size" android:src="@drawable/ic_throttling" android:tint="@color/color_throttling_primary" android:layout_marginEnd="@dimen/legend_icon_horizontal_margin" android:backgroundTint="@color/color_throttling_background" />
+        <TextView android:textSize="@dimen/legend_label_size" android:textColor="@color/color_legend_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/throttling" />
+    </LinearLayout>
+    <LinearLayout android:gravity="end|center" android:id="@id/legend_cpu" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent" android:paddingEnd="16.0dip">
+        <ImageView android:background="@drawable/ic_legend_data_set" android:padding="@dimen/legend_icon_padding" android:layout_width="@dimen/legend_icon_size" android:layout_height="@dimen/legend_icon_size" android:src="@drawable/ic_cpu" android:tint="@color/color_cpu_primary" android:layout_marginEnd="@dimen/legend_icon_horizontal_margin" android:backgroundTint="@color/color_cpu_background" />
+        <TextView android:textSize="@dimen/legend_label_size" android:textColor="@color/color_legend_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cpu_usage" />
+    </LinearLayout>
+</LinearLayout>

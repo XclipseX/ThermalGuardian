@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="@style/GGWinset.Font.Medium" android:textSize="@dimen/dialog_title" android:textStyle="bold" android:textColor="@color/dialog_header_text_color" android:id="@id/title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dialog_padding_top" android:paddingHorizontal="@dimen/dialog_padding" />
+    <TextView android:textAppearance="@style/GGWinset.Font.Regular" android:textSize="@dimen/dialog_message" android:textColor="@color/dialog_body_text_color" android:id="@id/message" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dialog_description_top_margin" android:layout_marginBottom="@dimen/dialog_description_bottom_margin" android:paddingHorizontal="@dimen/dialog_padding" />
+</LinearLayout>

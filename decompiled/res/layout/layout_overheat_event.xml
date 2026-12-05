@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="64.0dip" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/img_overheat" android:visibility="invisible" android:layout_width="@dimen/charging_icon_size" android:layout_height="@dimen/charging_icon_size" android:layout_marginBottom="@dimen/charging_icon_margin_bottom" />
+    <View android:id="@id/view_overheat_period_time" android:background="@color/color_throttling_background" android:layout_width="wrap_content" android:layout_height="@dimen/chart_height" />
+</LinearLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/action_bar_container" android:tag="layout/custom_actionbar_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/select_all_layout" android:focusable="true" android:visibility="visible" android:clickable="true" android:layout_width="wrap_content" android:layout_height="fill_parent">
+        <CheckBox android:id="@id/all_checkbox" style="@style/MultiSelectionActionBarCheckbox" />
+        <TextView android:textSize="@dimen/action_bar_all_text_size" android:textColor="@color/winset_actionbar_select_all_text_color" android:id="@id/tvAll" android:focusable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/action_bar_text_all_margin_top" android:minHeight="@dimen/action_bar_text_all_height" android:text="@string/text_all" android:includeFontPadding="false" />
+    </LinearLayout>
+    <TextView android:textAppearance="@style/CustomActionBarTextStyle" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/selected_text" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/select_apps" android:singleLine="true" android:layout_marginStart="@dimen/winset_list_controller_margin_end" android:layout_toEndOf="@id/select_all_layout" />
+    <TextView android:textAppearance="@style/CustomActionBarTextStyle" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/selected_text_floating" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="" android:singleLine="true" android:layout_marginStart="@dimen/action_bar_floating_select_text_margin_start" android:layout_toEndOf="@id/select_all_layout" />
+</RelativeLayout>

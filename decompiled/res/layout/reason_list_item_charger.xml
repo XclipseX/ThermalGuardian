@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/ll_reason_item_charger" android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/two_lines_height" android:paddingStart="@dimen/padding_left" android:paddingEnd="@dimen/padding_right">
+        <TextView android:textSize="@dimen/main_text" android:textStyle="bold" android:textColor="@color/main_text_color" android:ellipsize="middle" android:id="@id/tv_reason_charger_title" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <TextView android:textSize="@dimen/text_content" android:textColor="@color/main_text_color" android:ellipsize="middle" android:id="@id/tv_reason_charger_content" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+</LinearLayout>

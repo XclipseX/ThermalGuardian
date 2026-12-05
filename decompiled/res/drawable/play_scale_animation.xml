@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector android:drawable="@drawable/ic_list_add"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <target android:name="add_object" android:animation="@animator/scale" />
+    <target android:name="add" android:animation="@animator/color" />
+</animated-vector>

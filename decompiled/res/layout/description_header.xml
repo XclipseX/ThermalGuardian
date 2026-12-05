@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:layout_gravity="center" android:id="@id/description_header_tv" android:paddingBottom="@dimen/description_margin_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/heavy_app_description" android:paddingHorizontal="@dimen/description_margin_horizontal" style="@style/description_text"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

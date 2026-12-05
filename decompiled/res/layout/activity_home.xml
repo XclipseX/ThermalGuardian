@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:tag="layout/activity_home_0" android:background="@color/sec_round_and_bg_color" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:tag="binding_1" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <include android:id="@id/extended_app_bar" layout="@layout/extended_app_bar_layout" />
+        <com.samsung.android.utilityapp.common.ui.GGNestedScrollView android:id="@id/nested_scroll_view" android:tag="binding_2" android:scrollbars="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+            <include android:id="@id/layout_content" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/content_home" />
+        </com.samsung.android.utilityapp.common.ui.GGNestedScrollView>
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/bounder_marginTop">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/sesl_bottom_left_round" android:tint="@color/sec_widget_round_and_bg_color" android:layout_alignParentBottom="true" android:layout_alignParentStart="true" />
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/sesl_bottom_right_round" android:tint="@color/sec_widget_round_and_bg_color" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true" />
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="@color/sec_widget_round_and_bg_color" android:layout_alignParentTop="true" android:layout_alignParentStart="true" />
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:tint="@color/sec_widget_round_and_bg_color" android:layout_alignParentTop="true" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+        <include android:id="@id/floating_app_bar" layout="@layout/floating_app_bar_layout" />
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</RelativeLayout>
